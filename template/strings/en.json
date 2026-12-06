@@ -1,0 +1,20 @@
+{
+  "start": "Start",
+  "next": "Next",
+  "previous": "Previous slide",
+  "contents": "Contents",
+  "notes": "Notes",
+  "presenter_notes": "Presenter notes",
+  "ask": "Ask the audience",
+  "play": "Play",
+  "pause": "Pause",
+  "motion_on": "Motion on",
+  "motion_off": "Motion off",
+  "fullscreen": "Full screen",
+  "fullscreen_hint": "Use the browser's full-screen command to expand the presentation.",
+  "close": "Close",
+  "sources": "Sources and illustrations",
+  "slide": "Slide",
+  "target": "Target",
+  "index_title": "Presentations"
+}

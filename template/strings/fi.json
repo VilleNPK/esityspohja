@@ -1,0 +1,20 @@
+{
+  "start": "Aloita",
+  "next": "Seuraava",
+  "previous": "Edellinen dia",
+  "contents": "Sisältö",
+  "notes": "Muistiinpanot",
+  "presenter_notes": "Esittäjän muistiinpanot",
+  "ask": "Kysy yleisöltä",
+  "play": "Toista",
+  "pause": "Tauko",
+  "motion_on": "Liike päällä",
+  "motion_off": "Liike pois",
+  "fullscreen": "Koko näyttö",
+  "fullscreen_hint": "Laajenna esitys selaimen koko näytön komennolla.",
+  "close": "Sulje",
+  "sources": "Lähteet ja kuvitus",
+  "slide": "Dia",
+  "target": "Tavoite",
+  "index_title": "Esitykset"
+}

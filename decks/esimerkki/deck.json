@@ -1,0 +1,153 @@
+{
+  "title": "Esityspohjan esittely",
+  "lang": "fi",
+  "brand": {
+    "name": "Esityspohja",
+    "tagline": "Yksi HTML-tiedosto, toimii ilman verkkoa"
+  },
+  "chapters": ["Mikä tämä on?", "Mitä dioja on tarjolla?", "Miten pääsen alkuun?"],
+  "sources": [
+    {"title": "Kuvitus", "note": "Esimerkin kuvat ovat paikkamerkkejä. Vaihda ne omiin."}
+  ],
+  "slides": [
+    {
+      "layout": "cover",
+      "chapter": 0,
+      "title": "Esitys mistä tahansa aiheesta.",
+      "kicker": "Esityspohja · esimerkki",
+      "lead": "Kerro agentille aihe ja yleisö. Saat valmiin esityksen, jonka voit avata selaimessa.",
+      "footnote": "Tämä esimerkki näyttää kaikki yhdeksän diatyyppiä.",
+      "image": "kansi.svg",
+      "imageAlt": "Kansikuvan paikkamerkki",
+      "notes": "Kansidia. Otsikko on lyhyt väite tai lupaus, enintään noin 35 merkkiä. Kuva on vapaaehtoinen.",
+      "ask": "Mistä aiheesta tarvitset seuraavan esityksen?"
+    },
+    {
+      "layout": "statement",
+      "chapter": 0,
+      "title": "Sisältö erillään ulkoasusta",
+      "lead": "Agentti kirjoittaa vain sisällön. Ulkoasu, navigointi ja animaatiot tulevat pohjasta.",
+      "columns": [
+        {"title": "Sinä päätät", "text": "Aiheen, yleisön, kielen, pituuden ja sen, mihin esitys päättyy."},
+        {"title": "Agentti tuottaa", "text": "Yhden deck.json-tiedoston ja kuvat. Koonti tarkistaa rakenteen ja kontrastit."}
+      ],
+      "cards": [
+        {"title": "Yksi tiedosto", "text": "Valmis esitys on yksi HTML-tiedosto, jossa kuvat ovat mukana."},
+        {"title": "Esittäjän tuki", "text": "Jokaisella dialla on muistiinpanot ja kysymys yleisölle."},
+        {"title": "Oma ilme", "text": "Nimi, logo ja värit asetetaan esityskohtaisesti."}
+      ],
+      "notes": "Statement-dia: johdanto, kaksi tai kolme saraketta ja enintään kolme korttia.",
+      "ask": "Kuka esityksen esittää ja missä?"
+    },
+    {
+      "layout": "cards",
+      "chapter": 1,
+      "title": "Kortit, joista aukeaa lisätietoa",
+      "lead": "Kortti voi avata listan yksityiskohtia. Hyvä, kun asiaa on enemmän kuin dialle mahtuu.",
+      "cards": [
+        {"title": "Kansi ja väite", "text": "Avaus ja ydinviesti.", "details": [["cover", "Otsikko, johdanto ja vapaaehtoinen kuva."], ["statement", "Johdanto, sarakkeet ja kortit."]]},
+        {"title": "Vertailu ja kulku", "text": "Luvut ja vaiheet.", "details": [["compare", "Vahvuudet, palkit ja taulukko."], ["flow", "Ketju vaiheita nuolilla."]]},
+        {"title": "Kuvat", "text": "Logot ja kuvaruudukot.", "details": [["logos", "Logoseinä valkoisilla laatoilla."], ["gallery", "Kuvaruudukko, jossa voi olla välilehtiä."], ["image", "Yksi iso kuva ja kuvateksti."]]},
+        {"title": "Lopetus", "text": "Seuraavat askeleet.", "details": [["steps", "Vaiheet, korostus ja yhteystiedot."]]},
+        {"title": "Tavallinen kortti", "text": "Ilman lisätietoja kortti ei ole painike."},
+        {"title": "Enintään kuusi", "text": "Kuusi korttia mahtuu yhdelle dialle."}
+      ],
+      "notes": "Cards-dia. Nuolella merkityt kortit avaavat lisätiedot. Lisätiedot annetaan pareina: nimi ja kuvaus.",
+      "ask": "Mikä näistä kiinnostaa eniten?"
+    },
+    {
+      "layout": "compare",
+      "chapter": 1,
+      "title": "Vertailu luvuilla",
+      "points": [
+        {"title": "Väite yksi", "text": "Lyhyt perustelu, yksi tai kaksi virkettä."},
+        {"title": "Väite kaksi", "text": "Jokainen väite saa oman sarakkeensa."},
+        {"title": "Väite kolme", "text": "Kolme saraketta on sopiva enimmäismäärä."}
+      ],
+      "example": {"label": "Esimerkki", "text": "Tarvitaan vähintään 12 yksikköä."},
+      "bars": {
+        "label": "Yksiköitä",
+        "target": 12,
+        "rows": [
+          {"name": "Vaihtoehto A", "value": 16, "highlight": true},
+          {"name": "Vaihtoehto B", "value": 10}
+        ]
+      },
+      "table": {
+        "head": ["Ominaisuus", "Vaihtoehto A", "Vaihtoehto B"],
+        "rows": [["Koko", "132 × 112 mm", "194 × 160 mm"], ["Lisäpaikkoja", "8", "6"]]
+      },
+      "footnote": "Luvut ovat keksittyjä esimerkkejä.",
+      "notes": "Compare-dia. Kaikki osat ovat vapaaehtoisia: väitteet, esimerkki, palkit, taulukko ja alaviite. Kerro aina, mistä luvut ovat peräisin.",
+      "ask": "Mikä luku ratkaisee sinun päätöksesi?"
+    },
+    {
+      "layout": "flow",
+      "chapter": 1,
+      "title": "Kulku vaiheesta toiseen",
+      "lead": "Ketju näyttää, miten asia etenee. Nuolen päälle voi kirjoittaa, mitä vaiheiden välillä liikkuu.",
+      "steps": [
+        {"title": "Pyyntö", "text": "Kerrot aiheen ja yleisön."},
+        {"title": "Sisältö", "text": "Agentti kirjoittaa deck.json-tiedoston.", "link": "aihe"},
+        {"title": "Koonti", "text": "Skripti tarkistaa ja kokoaa HTML-tiedoston.", "link": "JSON"},
+        {"title": "Esitys", "text": "Avaat linkin puhelimella tai näytöllä.", "link": "HTML"}
+      ],
+      "notes": "Flow-dia: kolmesta viiteen vaihetta. Kentän link teksti näkyy nuolen yläpuolella.",
+      "ask": "Missä vaiheessa haluat itse tarkistaa sisällön?"
+    },
+    {
+      "layout": "logos",
+      "chapter": 1,
+      "title": "Logoseinä",
+      "items": [
+        {"asset": "logo-1.svg", "alt": "Esimerkki A"},
+        {"asset": "logo-2.svg", "alt": "Esimerkki B"},
+        {"asset": "logo-3.svg", "alt": "Esimerkki C"}
+      ],
+      "notes": "Logos-dia. Käytä vain logoja, jotka käyttäjä on antanut ja joiden näyttämiseen on lupa. Vaaleat logot saavat tumman laatan kentällä dark.",
+      "ask": "Tunnetko jonkun näistä?"
+    },
+    {
+      "layout": "gallery",
+      "chapter": 1,
+      "title": "Kuvaruudukko välilehdillä",
+      "tabs": [
+        {"label": "Ensimmäinen ryhmä", "items": [
+          {"asset": "kuva-1.svg", "caption": "Kuva yksi"}, {"asset": "kuva-2.svg", "caption": "Kuva kaksi"},
+          {"asset": "kuva-3.svg", "caption": "Kuva kolme"}, {"asset": "kuva-4.svg", "caption": "Kuva neljä"}
+        ]},
+        {"label": "Toinen ryhmä", "items": [
+          {"asset": "kuva-5.svg", "caption": "Kuva viisi"}, {"asset": "kuva-6.svg", "caption": "Kuva kuusi"},
+          {"asset": "kuva-7.svg", "caption": "Kuva seitsemän"}, {"asset": "kuva-8.svg", "caption": "Kuva kahdeksan"}
+        ]}
+      ],
+      "notes": "Gallery-dia. Yhdelle välilehdelle mahtuu enintään 16 kuvaa. Jos ryhmiä on vain yksi, välilehtiä ei näytetä.",
+      "ask": "Mikä näistä on lähimpänä omaa tilannettasi?"
+    },
+    {
+      "layout": "image",
+      "chapter": 1,
+      "title": "Yksi iso kuva",
+      "image": "kuva-4.svg",
+      "imageAlt": "Paikkamerkkikuva",
+      "caption": "Kuvateksti kertoo, mitä kuvassa on ja mistä se on peräisin.",
+      "notes": "Image-dia: kaavio, valokuva tai kuvakaappaus. Johdantoteksti on vapaaehtoinen.",
+      "ask": "Mitä kuvasta pitäisi jäädä mieleen?"
+    },
+    {
+      "layout": "steps",
+      "chapter": 2,
+      "title": "Näin pyydät esityksen",
+      "lead": "Kolme asiaa riittää alkuun. Agentti kysyy loput.",
+      "steps": [
+        {"title": "Kerro aihe ja yleisö", "text": "Esimerkiksi: tee esitys tuotteesta X asiakkaan suunnittelijoille."},
+        {"title": "Anna aineisto", "text": "Liitä tekstit, kuvat ja logot, joita saa käyttää. Agentti ei keksi faktoja."},
+        {"title": "Päätä lopetus", "text": "Mitä haluat yleisön tekevän esityksen jälkeen?"}
+      ],
+      "highlight": {"label": "Lopputulos", "text": "Linkki valmiiseen esitykseen ja pull request, jonka hyväksyt itse."},
+      "contact": "Nimi · Titteli · osoite.example",
+      "notes": "Steps-dia sopii lopetukseen: kolme askelta, korostus ja yhteystiedot.",
+      "ask": "Mistä aiheesta aloitetaan?"
+    }
+  ]
+}
