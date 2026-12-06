@@ -1,0 +1,1075 @@
+{
+ "title": "Projects with Claude",
+ "lang": "en",
+ "brand": {
+  "name": "Projects with Claude",
+  "tagline": "Ville Kivelä · December 2026"
+ },
+ "chapters": [
+  "The whole picture",
+  "Five projects taken furthest",
+  "Everything else",
+  "What it adds up to"
+ ],
+ "sources": [
+  {
+   "title": "Project notes from conversations with Claude",
+   "note": "scope, decisions and statuses as stated by Ville, dated in the notes"
+  },
+  {
+   "title": "VilleNPK/gt7-coach README",
+   "url": "https://github.com/VilleNPK/gt7-coach",
+   "note": "feature list and development model, read 6.12.2026"
+  },
+  {
+   "title": "VilleNPK/home-ai PROJECT.md",
+   "url": "https://github.com/VilleNPK/home-ai",
+   "note": "milestone table, read 6.12.2026"
+  },
+  {
+   "title": "VilleNPK/hcm-ecu pull requests",
+   "url": "https://github.com/VilleNPK/hcm-ecu/pulls",
+   "note": "nine open pull requests, read 6.12.2026"
+  }
+ ],
+ "slides": [
+  {
+   "layout": "cover",
+   "chapter": 0,
+   "title": "Everything I built with Claude.",
+   "kicker": "Project portfolio · December 2026",
+   "lead": "23 development projects: phone apps, machine demos, an engine controller, a smart home and a local AI fallback.",
+   "footnote": "Five projects get a closer look. The rest are listed with one line each.",
+   "notes": "Personal overview, not for sharing as such: it contains Exertus-internal and home details. Sources are the project notes from the conversations plus three repositories read on 6.12.2026 (gt7-coach, home-ai, hcm-ecu). Statuses are from those notes and may have moved since.",
+   "ask": "Which of these would I continue if I could keep only three?"
+  },
+  {
+   "layout": "statement",
+   "chapter": 0,
+   "title": "One way of working carries every project",
+   "lead": "The projects differ, the method does not. That is why a new one can start in an evening.",
+   "columns": [
+    {
+     "title": "Phone first",
+     "text": "No Android Studio and no laptop steps. GitHub Actions or Cloud Build makes the APK, and I get a link to tap."
+    },
+    {
+     "title": "Small verified steps",
+     "text": "One milestone is one branch and one pull request. PROJECT.md is the source of truth and is updated in every PR."
+    },
+    {
+     "title": "Several agents",
+     "text": "Claude designs and codes, Codex reviews pull requests, and a local model stands by as the fallback."
+    }
+   ],
+   "cards": [
+    {
+     "title": "I own the hardware tests",
+     "text": "Agents never get a result on trust. I run it on the device and report back."
+    },
+    {
+     "title": "Safety rules are absolute",
+     "text": "Nothing opens a door, drives an output or fires a coil without an explicit decision."
+    },
+    {
+     "title": "Text lives in one file",
+     "text": "English keys and Finnish values in one resource file. Code and logs stay in English."
+    }
+   ],
+   "notes": [
+    "The method came from GT7 Coach and Kirves app and was then copied from repo to repo: build setup, review rule and merge rule travel with it.",
+    "Karpathy style here means small end-to-end steps, a PROJECT.md that separates observed from assumed, and one next experiment at a time."
+   ],
+   "ask": "Which part of the method saves the most time, and which part do I skip most often?"
+  },
+  {
+   "layout": "cards",
+   "chapter": 0,
+   "title": "23 projects in four groups",
+   "lead": "Tap a group to see every project in it with one line each.",
+   "cards": [
+    {
+     "title": "Machine control and Exertus",
+     "text": "8 projects around the CDC1430, Guitu and Exertus sales tooling.",
+     "details": [
+      [
+       "Physical AI demo",
+       "Pixel 8 Pro as the brain of a CDC1430 fan rig, tip control, Doom on Guitu, Messudemo, joulukalenteri."
+      ],
+      [
+       "Vihta 5",
+       "Guitu mobile: edit CDC1430 TOML projects on the phone, make through an agent on a Windows machine."
+      ],
+      [
+       "CODESYS to Guitu translator",
+       "Web app that fills a new Guitu project from a PLCopenXML export. Deterministic core, LLM suggestions for gaps."
+      ],
+      [
+       "ELM-testi and AtomCAN",
+       "Bluetooth OBD dongle and an M5Stack AtomS3 Lite with CAN base as a CANopen link to Exertus devices."
+      ],
+      [
+       "Copilot quote agent",
+       "Copilot Studio agent with Power Automate flows, volume-tiered hardware pricing and spec-based labour estimates."
+      ],
+      [
+       "WordPress AI content plugins",
+       "AI SEO content plugin and a page builder plugin for exertus.fi, reviewed as HTML example views."
+      ],
+      [
+       "iVT Expo lead tracker",
+       "React mobile app for capturing prospects at the trade show."
+      ],
+      [
+       "Esityspohja",
+       "This presentation template, started from the Exertus OEM trade-fair deck."
+      ]
+     ]
+    },
+    {
+     "title": "Personal apps",
+     "text": "10 apps for home, hobbies and daily life, mostly Android.",
+     "details": [
+      [
+       "GT7 Coach",
+       "Real-time driving coach for Gran Turismo 7 from PS5 telemetry."
+      ],
+      [
+       "Köysti (home-ai)",
+       "Own home control app: access control, lights, cameras, rules, voice."
+      ],
+      [
+       "Kirves app",
+       "Bookkeeping and water billing for a two-apartment housing company."
+      ],
+      [
+       "Water billing web app",
+       "Apps Script predecessor of Kirves: meter readings, PDF invoices with barcodes, bank CSV import."
+      ],
+      [
+       "MyWallBall",
+       "Rear camera tracks a kicked football against a wall and speaks speed and accuracy."
+      ],
+      [
+       "Ostosrobotti and Ostoslista",
+       "Claude fills web-shop carts on the NUC, the phone app repeats them from recipes."
+      ],
+      [
+       "Projektiohjaamo",
+       "Dashboard for all parallel projects, APK plus web view, data in Google Drive."
+      ],
+      [
+       "Gordix Paja",
+       "G-code tool for the Muherz Gordix CNC at gordix-paja.web.app."
+      ],
+      [
+       "Urakkakisa",
+       "Offline strategy game that uses Gemini Nano on the phone."
+      ],
+      [
+       "change_user",
+       "Lock-screen switcher between two full Android users on the Pixel."
+      ]
+     ]
+    },
+    {
+     "title": "Engineering tools",
+     "text": "4 projects for the race car and for engines.",
+     "details": [
+      [
+       "HCM-ECU",
+       "Ignition, injection and fan control for a 1781 cc engine on an Exertus HCM2110S."
+      ],
+      [
+       "2D CFD simulator",
+       "Lattice Boltzmann D2Q9 solver as an Apps Script web app with vehicle presets and force estimates."
+      ],
+      [
+       "Engine power estimation tool",
+       "BMEP-based physics in Apps Script and Sheets, Finnish terminology."
+      ],
+      [
+       "Kupla action guidance",
+       "35 micro-tasks across 13 work areas of the VW Beetle race car build, with a Sheets dashboard."
+      ]
+     ]
+    },
+    {
+     "title": "AI infrastructure",
+     "text": "1 project with three pilot repositories.",
+     "details": [
+      [
+       "Local AI fallback",
+       "Local model on the RTX 3070 laptop that can maintain the projects if cloud AI is unavailable or too expensive."
+      ],
+      [
+       "fallback-base",
+       "English-only template repository that new fallback projects are cloned from."
+      ],
+      [
+       "fallback-web-pilot",
+       "Web pilot built from the template, Finnish UI values with English keys."
+      ],
+      [
+       "fallback-guitu-pilot",
+       "Guitu pilot on three CDC1430 base projects, with the view-and-commands tool."
+      ]
+     ]
+    }
+   ],
+   "notes": "Open each card for the full list. Counted as development projects only: sales cases and tool evaluations are left out on purpose. The three fallback pilot repos are counted inside the local AI project.",
+   "ask": "Which group has grown without my deciding that it should?"
+  },
+  {
+   "layout": "flow",
+   "chapter": 0,
+   "title": "Every project moves the same way",
+   "lead": "From an idea to a tested build, the loop stays short and always ends on a real device.",
+   "steps": [
+    {
+     "title": "Interview",
+     "text": "Goal, limits and first milestone are agreed before code."
+    },
+    {
+     "title": "Repo",
+     "text": "New repository with PROJECT.md and the copied build setup.",
+     "link": "scope"
+    },
+    {
+     "title": "Pull request",
+     "text": "One milestone, one branch. Codex reviews it.",
+     "link": "issue"
+    },
+    {
+     "title": "Build",
+     "text": "CI builds the APK or web page and gives a link.",
+     "link": "merge"
+    },
+    {
+     "title": "Device test",
+     "text": "I test on real hardware and report what I saw.",
+     "link": "APK"
+    }
+   ],
+   "notes": "The interview step matters: most projects started with Claude asking multiple-choice questions before any code. The last arrow is the one only I can do.",
+   "ask": "Where does a project usually stall: at the idea, at the merge or at the hardware test?"
+  },
+  {
+   "layout": "statement",
+   "chapter": 1,
+   "title": "A phone became the brain of a machine demo",
+   "lead": "Physical AI demo: a Pixel 8 Pro sees and decides, an Exertus CDC1430 drives the machine.",
+   "columns": [
+    {
+     "title": "The rig",
+     "text": "Pixel 8 Pro, CDC1430 with its ESP over BLE, and a fan that runs in both directions, range minus 100 to plus 100 percent."
+    },
+    {
+     "title": "Machine vision control",
+     "text": "Two modes: hand gestures and person distance. A raised fist always stops control in both."
+    },
+    {
+     "title": "Remote view",
+     "text": "The phone is the gateway to Firebase in Europe. The web dashboard is growing into a web-Canto with SDO and trend views."
+    }
+   ],
+   "cards": [
+    {
+     "title": "Tip control",
+     "text": "2D boom with a hook, driven by joystick or phone. Written as Guitu scripts in the demo project."
+    },
+    {
+     "title": "AtomCAN",
+     "text": "AtomS3 Lite with a CAN base as my own bridge, flashed from the browser. ISOBUS and UDS planned."
+    },
+    {
+     "title": "Music demo",
+     "text": "The rig plays music by varying PWM frequency. Madetoja's Häjyt was picked for the LinkedIn video."
+    }
+   ],
+   "notes": [
+    "Started in October 2026 as an almost physical AI demo for trade fairs, with about an hour a day.",
+    "The fan control was found in the demo's own Guitu project: CDC1430 pair 9 output, control signal selector 0x2001:19, so no Bluetooth snooping was needed.",
+    "The temperature-driven fan mode was dropped as a poor demo. The autonomous RC car idea is on hold until it has internal approval."
+   ],
+   "ask": "Is the next step the tabletop boom (M7) or the RC car?"
+  },
+  {
+   "layout": "flow",
+   "chapter": 1,
+   "title": "The CDC1430 display proved far more capable",
+   "lead": "It started as a joke about running Doom. It ended with a decision to take the graphics into production.",
+   "steps": [
+    {
+     "title": "Guitu raycaster",
+     "text": "A Freedoom raycaster compiles and runs on the device as Guitu script."
+    },
+    {
+     "title": "Generic C add-on",
+     "text": "Image-processing functions in own-C, called from Guitu. Logic stays in Guitu.",
+     "link": "too slow"
+    },
+    {
+     "title": "16-bit Arm-2D",
+     "text": "Hi-colour Messudemo with gradients. Four-band drawing saves RAM.",
+     "link": "new firmware"
+    },
+    {
+     "title": "Cold start solved",
+     "text": "Cold start works 100 percent with the current builds.",
+     "link": "fixes"
+    },
+    {
+     "title": "Production decision",
+     "text": "The work proved what the hardware can do.",
+     "link": "17.11."
+    }
+   ],
+   "notes": [
+    "This chain is the most valuable result of the whole portfolio for Exertus: the graphics have been decided to go into production, although the exact technical implementation is open.",
+    "Reference measurement: my own Doom1 built purely on Guitu blocks ran at a 200 to 400 ms cycle on the device, which set the limit for script drawing.",
+    "Hardware bring-up findings went to product development: Flying master timeout 100, config.gui loaded separately with Canto, 8-bit builds with the exe4057 container and 16-bit builds with the arm2d container."
+   ],
+   "ask": "Which of these findings is still only in my head and not in a document for R&D?"
+  },
+  {
+   "layout": "cards",
+   "chapter": 1,
+   "title": "What the display work produced",
+   "lead": "Six deliverables came out of one experiment. Tap a card for details.",
+   "cards": [
+    {
+     "title": "Messudemo",
+     "text": "Exertus User Interface capabilities: modern machine UIs with a carousel.",
+     "details": [
+      [
+       "Machines",
+       "Crusher, excavator, underblade, wheel loader, engine and transmission controller."
+      ],
+      [
+       "Navigation",
+       "A machine opens on its first page, Enter makes pages float, X returns to the start carousel."
+      ],
+      [
+       "Versions",
+       "16-bit Arm-2D, pure Guitu 8-bit without C, and a web version."
+      ]
+     ]
+    },
+    {
+     "title": "Web demo",
+     "text": "The same demo for exertus.fi as a WordPress plugin with a shortcode.",
+     "details": [
+      [
+       "Hosting",
+       "Directly on the Exertus server, not embedded from Firebase."
+      ],
+      [
+       "Public test site",
+       "physai-messu.web.app, hidden from search engines."
+      ]
+     ]
+    },
+    {
+     "title": "Joulukalenteri",
+     "text": "24 work machines as 16-bit pixel art, one door per day.",
+     "details": [
+      [
+       "On the device",
+       "Enter opens the next unopened door. The last door is Santa's tracked sleigh."
+      ],
+      [
+       "On the web",
+       "Doors open by the Finnish date. Test site exertus-joulu.web.app."
+      ]
+     ]
+    },
+    {
+     "title": "Doom on the CDC1430",
+     "text": "Full E1M1 played with the display's own four keys.",
+     "details": [
+      [
+       "Keys",
+       "Arrows turn, Enter walks, X shoots, both arrows open doors."
+      ],
+      [
+       "Scope",
+       "Skill level at start, automatic weapon switch, Doom-style end screen."
+      ]
+     ]
+    },
+    {
+     "title": "Internal presentation",
+     "text": "Ten minutes for Exertus on what the experiment means.",
+     "details": [
+      [
+       "Message",
+       "Rich features in a small package while memory prices rise."
+      ],
+      [
+       "Praise",
+       "Guitu's TOML format lets AI concentrate on logic."
+      ]
+     ]
+    },
+    {
+     "title": "Agent guide for Guitu",
+     "text": "Repo instructions so any agent can write a maintainable Guitu program.",
+     "details": [
+      [
+       "Style",
+       "Focus and engage features, clear variable names, sub-windows, labels instead of text images."
+      ],
+      [
+       "References",
+       "Guitu block help, style database and the official DejaVu fonts are in the repo."
+      ]
+     ]
+    }
+   ],
+   "notes": "The original Doom E1M1 from my own shareware WAD stays strictly for my own use. Freedoom is the version for anything public. The joulukalenteri rework moved to another conversation.",
+   "ask": "Which of these should be shown to a customer first?"
+  },
+  {
+   "layout": "statement",
+   "chapter": 1,
+   "title": "A fallback if cloud AI becomes 100 times dearer",
+   "lead": "Local AI: a model at home that can keep my projects alive without any cloud provider.",
+   "columns": [
+    {
+     "title": "The goal",
+     "text": "Small maintenance and moderate further development of my projects with a local model, accepting slower and lower quality."
+    },
+    {
+     "title": "The machine",
+     "text": "Acer Predator laptop, RTX 3070 with 8 GB, 16 GB RAM. NVMe moved to AHCI: 0.9 to 2.8 GB/s. Intel runs the desktop so the RTX stays free."
+    },
+    {
+     "title": "The verdict",
+     "text": "On 30.11.2026 I judged it usable as a backstop for when the internet or Claude is down. I had been sceptical."
+    }
+   ],
+   "cards": [
+    {
+     "title": "Night pipeline",
+     "text": "A giant model through SSD inference, one call per issue. Daytime runs are fine too."
+    },
+    {
+     "title": "Inkling first",
+     "text": "A smaller model handles real use first, with DeepSeek as its fallback."
+    },
+    {
+     "title": "English only",
+     "text": "Issues, plans and comments stay in English for the fallback agent."
+    }
+   ],
+   "notes": [
+    "Position stated on 1.12.2026: I am not building models of my own. Frontier models stay in use for 99 percent of the work because their price and quality are superior. The local model is a backstop, and the technology interests me.",
+    "Hardware purchases considered and rejected: a used RTX 4090 would not pay for itself. A laptop RAM upgrade is still open if it shows real potential."
+   ],
+   "ask": "Would I notice within a week if the fallback stopped working?"
+  },
+  {
+   "layout": "flow",
+   "chapter": 1,
+   "title": "From two practice repos to a fallback template",
+   "lead": "The fallback agent learned on small Android apps and then moved to web and Guitu.",
+   "steps": [
+    {
+     "title": "change_user",
+     "text": "First local-model experiment against GitHub."
+    },
+    {
+     "title": "MyWallBall",
+     "text": "Second practice project for the fallback agent.",
+     "link": "19.11."
+    },
+    {
+     "title": "fallback-base",
+     "text": "Template repository, fully in English.",
+     "link": "27.11."
+    },
+    {
+     "title": "Web pilot",
+     "text": "First clone of the template.",
+     "link": "same day"
+    },
+    {
+     "title": "Guitu pilot",
+     "text": "Three CDC1430 base projects, levels from script to C.",
+     "link": "28.11."
+    }
+   ],
+   "notes": "change_user and MyWallBall were practice targets, not goals in themselves. The template is the real product: a repository I can clone to get Guitu code, a Kotlin app or a web view from the local model.",
+   "ask": "Which of my real projects should get its FALLBACK_AGENT.md next?"
+  },
+  {
+   "layout": "cards",
+   "chapter": 1,
+   "title": "What the Guitu pilot taught",
+   "lead": "A local model built a Guitu project that compiles and runs in the simulator.",
+   "cards": [
+    {
+     "title": "View and commands",
+     "text": "A compact view of the TOML that the model edits with commands.",
+     "details": [
+      [
+       "Why",
+       "Many times more test runs than sending the whole project."
+      ],
+      [
+       "Next",
+       "Composite commands with automatic placement, for example adding a whole row."
+      ]
+     ]
+    },
+    {
+     "title": "One call, whole project",
+     "text": "Chain mode was rejected after three test runs.",
+     "details": [
+      [
+       "Decision 29.11.",
+       "A whole Guitu project is asked from the local model in one call."
+      ]
+     ]
+    },
+    {
+     "title": "It compiles and runs",
+     "text": "The project built into an empty CDC1430 project works in the simulator.",
+     "details": [
+      [
+       "Warnings",
+       "Mostly images that do not fit their objects, harmless."
+      ],
+      [
+       "Checked by",
+       "I compiled it in Guitu myself on 28.11.2026."
+      ]
+     ]
+    },
+    {
+     "title": "Libraries beat prompts",
+     "text": "Recurring things like start-up initialisation come from a library.",
+     "details": [
+      [
+       "Reason",
+       "Assuming a variable starts at zero is dangerous: memory may hold another value at start."
+      ]
+     ]
+    },
+    {
+     "title": "Levels of change",
+     "text": "Script logic, UI and parameters first. C code only as the last level.",
+     "details": [
+      [
+       "Rule",
+       "Solutions stay on the TOML side unless C is explicitly required."
+      ]
+     ]
+    },
+    {
+     "title": "Still weak",
+     "text": "Navigation and focus and engage functions.",
+     "details": [
+      [
+       "Open",
+       "The FocusTest project waits for my Make and simulator run, and for more examples made in Guitu."
+      ]
+     ]
+    }
+   ],
+   "notes": "The comparison with the Guitu MCP was dropped on 28.11.: my MCP copy is built on an older Guitu 5, and it suits small changes while my goal is whole projects. Exertus R&D will make the production MCP in due course.",
+   "ask": "What would it take to get a simple model project from scratch in one hour?"
+  },
+  {
+   "layout": "statement",
+   "chapter": 1,
+   "title": "One app instead of five vendor apps",
+   "lead": "Köysti (home-ai): my own home control on spare Pixel phones, named after its wake word.",
+   "columns": [
+    {
+     "title": "Devices brought in",
+     "text": "Paradox EVO192 access control through the IP150+, Plejd lights, two Tapo C210 cameras and a Tuya light on the LAN."
+    },
+    {
+     "title": "Hub phones",
+     "text": "Pixel 6 Pro in the garage and Pixel 8 Pro for the hall and kitchen run the background service, cameras and wake word."
+    },
+    {
+     "title": "Cloud and web",
+     "text": "States go to Firestore in Europe. Google sign-in only. A web admin view with a floor plan and event pictures."
+    }
+   ],
+   "cards": [
+    {
+     "title": "Rules engine",
+     "text": "When, if and then rules with and, or, not, time windows, sun clock and own states."
+    },
+    {
+     "title": "Finnish voice",
+     "text": "Wake word Hei, Köysti, voice commands and announcements on the cast speakers."
+    },
+    {
+     "title": "Remote control",
+     "text": "A phone without device access sends a command through Firestore and the hub runs it."
+    }
+   ],
+   "notes": [
+    "Köysti is by far the most developed project by volume: PROJECT.md lists about 90 milestone rows and pull request numbers reach 94, nearly all merged between 28.10. and 7.11.2026.",
+    "The access control is my own separate system. Roles: I am owner, my spouse gets the remote view with her own Google account, the hub phone has its own account.",
+    "Firebase stays on the free tier. No billing without asking me."
+   ],
+   "ask": "Could I uninstall BlueEye and the Plejd app today?"
+  },
+  {
+   "layout": "steps",
+   "chapter": 1,
+   "title": "Köysti went from reading a panel to running the house",
+   "lead": "Ten days of small experiments, each one verified on the real devices before the next.",
+   "steps": [
+    {
+     "title": "Paradox without the vendor app",
+     "text": "28.10. to 1.11.: panel reached through the SWAN cloud, status and live events read, doors controlled from a button, then moved to the home LAN."
+    },
+    {
+     "title": "Rules, voice and cloud",
+     "text": "31.10. to 5.11.: rule engine in the background service, automation proposals as JSON that I approve, wake word, Firebase states and remote commands."
+    },
+    {
+     "title": "Web and polish",
+     "text": "2.11. to 7.11.: admin page, events with pictures, floor plan view, kiosk mode, safe self-update and the same look in app and web."
+    }
+   ],
+   "highlight": {
+    "label": "Still open",
+    "text": "Vallox, a visual rule editor, camera recognition driving lights and the garage door operator."
+   },
+   "notes": [
+    "Order of work: house mapping first, then read-only, then one control chain end to end. Locks were read-only until the status bits were found by experiment.",
+    "Open in PROJECT.md: Vallox is specified but not built, the visual rule editor and extra web features are proposed, the camera recognition to lights idea waits.",
+    "Standing principle from 4.11.: every feature must be manageable from all phones and from the web, even though it runs through the main hub."
+   ],
+   "ask": "What is the smallest thing still missing before I call the access control part done?"
+  },
+  {
+   "layout": "statement",
+   "chapter": 1,
+   "title": "An engine controller on a work-machine ECU",
+   "lead": "HCM-ECU: ignition, injection and fan control on an Exertus HCM2110S with nothing extra beside it.",
+   "columns": [
+    {
+     "title": "The engine",
+     "text": "1781 cc inline-four, 8-valve head, naturally aspirated, 12:1. About 150 hp now on one Weber, target 200 to 250 hp."
+    },
+    {
+     "title": "The controller",
+     "text": "HCM2110S with own-C and firmware features. 36-1 crank wheel. No driver boxes or extra transistors."
+    },
+    {
+     "title": "Absolute rules",
+     "text": "Default all off. No fuel or spark without a crank signal. Maps applied only whole and CRC-checked."
+    }
+   ],
+   "cards": [
+    {
+     "title": "Display is never critical",
+     "text": "The AtomS3 or phone configures and shows. It is never on the engine-critical path."
+    },
+    {
+     "title": "Bench tests from Guitu",
+     "text": "A CDC1430 Guitu program requests the HCM tests the same way Canto does."
+    },
+    {
+     "title": "Parts so far",
+     "text": "Wideband lambda in use, E85 sensor ordered, short FAJS throttle bodies chosen."
+    }
+   ],
+   "notes": [
+    "Started 29.11.2026 in its own repository. Documentation in Finnish, code and comments in English, questions as multiple-choice surveys.",
+    "Coil drive: low-side outputs trigger logic-level coils because they are fast with low jitter. Coil plus comes from three paralleled high-side outputs. The speed is still to be measured.",
+    "Architecture direction from 1.12.: use the Exertus firmware features per the CANopen profile wherever possible, since the device is designed with safety in mind."
+   ],
+   "ask": "Which measurement on the bench would tell me the low-side edge is accurate enough?"
+  },
+  {
+   "layout": "cards",
+   "chapter": 1,
+   "title": "Nine milestones wait for my merge",
+   "lead": "HCM-ECU has nine open pull requests, M0 to M3c. Main still has only the README.",
+   "cards": [
+    {
+     "title": "M0 and M1: core on the PC",
+     "text": "Crank decoder and engine core as pure C with simulator tests.",
+     "details": [
+      [
+       "PR 1",
+       "M0: crank decoder core, simulator tests, CI and PROJECT.md."
+      ],
+      [
+       "PR 2",
+       "M1: engine core on the PC with settings, calculation, timing and live data."
+      ]
+     ]
+    },
+    {
+     "title": "M2: HCM Tuner",
+     "text": "Tuning program as APK and browser app against the simulator.",
+     "details": [
+      [
+       "PR 3",
+       "M2: HCM Tuner against the simulator."
+      ],
+      [
+       "PR 4",
+       "M2b: 70s racing theme, 3D maps, tuning help and wideband lambda."
+      ]
+     ]
+    },
+    {
+     "title": "M2c and M2d: autotune",
+     "text": "RaceBox Micro acts as the dyno. Accelerations tune the engine.",
+     "details": [
+      [
+       "PR 5",
+       "M2c: RaceBox, lap times and autotune."
+      ],
+      [
+       "PR 6",
+       "M2d: tuning modes with RaceBox as the dyno."
+      ],
+      [
+       "Modes",
+       "Dyno pull, part-throttle acceleration, ignition search, lambda delay test."
+      ],
+      [
+       "Rule",
+       "VE corrections are written only after the run, once I approve."
+      ]
+     ]
+    },
+    {
+     "title": "M3: on the HCM2110S",
+     "text": "First tries in the own-C container, crank and cam edges.",
+     "details": [
+      [
+       "PR 7",
+       "M3a: first try in the HCM2110S own-C container."
+      ],
+      [
+       "PR 8",
+       "M3b: microsecond clock on TIM2, crank and cam edges, software wheel."
+      ],
+      [
+       "PR 9",
+       "M3c: crank from DI32 with TIM8 capture, cam from DI33, off by default."
+      ]
+     ]
+    },
+    {
+     "title": "UI direction",
+     "text": "Pared-down screens, help only when selected.",
+     "details": [
+      [
+       "Maps",
+       "VE-based tuning with the usual 3D maps."
+      ],
+      [
+       "Not used",
+       "Car mass is not used in autotune. Power and torque are nice to know only."
+      ]
+     ]
+    },
+    {
+     "title": "Later",
+     "text": "Knock detection that feeds the HCM directly, intake manifold made to fit.",
+     "details": [
+      [
+       "Knock",
+       "If a chip is needed it must feed the HCM with no unit in between."
+      ],
+      [
+       "Fuel",
+       "E85 flex fuel sensor ordered from Finjector."
+      ]
+     ]
+    }
+   ],
+   "notes": "Read from the repository on 6.12.2026: main holds only the initial README, and pull requests 1 to 9 are all open. Nothing in this project has run on the engine. The first hardware step is the crank signal on the bench.",
+   "ask": "Do I merge M0 to M2 now and keep M3 open until the bench test?"
+  },
+  {
+   "layout": "statement",
+   "chapter": 1,
+   "title": "A race engineer in the phone",
+   "lead": "GT7 Coach: reads Gran Turismo 7 telemetry from the PS5 and coaches by voice while I drive.",
+   "columns": [
+    {
+     "title": "Real time and offline",
+     "text": "UDP telemetry on the local network, comparison with a reference lap, Android's own speech. No cloud, no account, no API keys."
+    },
+    {
+     "title": "What works",
+     "text": "Spoken coaching in two languages, Race engineer mode, track map with replay, debrief corner by corner, reference laps."
+    },
+    {
+     "title": "How it was built",
+     "text": "Entirely from the phone. Cloud Build compiles. Several language models work in parallel on narrow work packages."
+    }
+   ],
+   "cards": [
+    {
+     "title": "Modular by design",
+     "text": "Core, feature and platform modules, so no agent needs the whole codebase."
+    },
+    {
+     "title": "Talkative coach",
+     "text": "Speech also under braking and mid-corner. Quiet windows are a switch, not the default."
+    },
+    {
+     "title": "On-device summaries",
+     "text": "LiteRT-LM with Gemma on the Pixel for post-session coaching, no network in the app."
+    }
+   ],
+   "notes": [
+    "The oldest of the five and the origin of the working method. The README lists as done: telemetry from the PS5 found on the WLAN, lap comparison and diagnoses, spoken coaching in English and Finnish, Race engineer mode with target corners, track map and replay, debrief by corner and reference management.",
+    "The last commit read on 6.12.2026 is from 30.10.2026: the race engineer judges a corner sequence by its total loss.",
+    "Goal for release: closed testing with friends on Play, no commercialisation yet."
+   ],
+   "ask": "When did I last drive a session with it, and what annoyed me?"
+  },
+  {
+   "layout": "cards",
+   "chapter": 2,
+   "title": "Other apps, each with a clear job",
+   "lead": "Six more apps. Tap a card for scope and status as noted.",
+   "cards": [
+    {
+     "title": "Kirves app",
+     "text": "Bookkeeping and water billing for the housing company.",
+     "details": [
+      [
+       "Design",
+       "Local-first Android app, receipts and archive in a Google Drive folder, no API keys."
+      ],
+      [
+       "Bank",
+       "OP statement CSV imported as one voucher with many lines, mapping that learns."
+      ],
+      [
+       "Acceptance test",
+       "Redo the 2025 bookkeeping from scratch, opening balances from the 2024 statement."
+      ],
+      [
+       "Next",
+       "Self-administration features inspired by Domi."
+      ]
+     ]
+    },
+    {
+     "title": "MyWallBall",
+     "text": "Camera behind the kicker tracks the ball against a wall.",
+     "details": [
+      [
+       "Outputs",
+       "Speed in 2D and 3D, accuracy against a tape target, shot count, voice feedback."
+      ],
+      [
+       "Method",
+       "Classical motion and shape detection in pure Kotlin, speed from the ball's known size."
+      ],
+      [
+       "Status",
+       "First ball test 31.10.2026 led to fixes for overcounted shots and too high speeds."
+      ]
+     ]
+    },
+    {
+     "title": "Gordix Paja",
+     "text": "G-code for the Gordix CNC from prompts, images and measurements.",
+     "details": [
+      [
+       "Decision",
+       "Stock firmware, work only at G-code level, Gordix Studio as the base."
+      ],
+      [
+       "Hosting",
+       "Public sign-in shell at gordix-paja.web.app, the app and projects in my Google Drive."
+      ],
+      [
+       "Use",
+       "Interior projects first, then car panels and guards. Plywood, plastics, pen and laser."
+      ]
+     ]
+    },
+    {
+     "title": "Ostosrobotti",
+     "text": "Fills web-shop carts on the phone from Claude's recipes.",
+     "details": [
+      [
+       "Idea",
+       "Claude in Chrome fills carts on the NUC and writes a recipe per shop."
+      ],
+      [
+       "App",
+       "Accessibility service repeats the cart in phone Chrome. It never orders or pays."
+      ],
+      [
+       "Plan",
+       "M0 data model, M1 list app, M2 robot for two shops, M3 the rest."
+      ]
+     ]
+    },
+    {
+     "title": "Projektiohjaamo",
+     "text": "One card per project: status, next step and conversation links.",
+     "details": [
+      [
+       "Why",
+       "Many parallel projects with Claude, Gemini, ChatGPT and a local model."
+      ],
+      [
+       "Form",
+       "APK plus web view, data in a Google Drive file."
+      ]
+     ]
+    },
+    {
+     "title": "Urakkakisa, change_user",
+     "text": "A Gemini Nano strategy game and a lock-screen user switcher.",
+     "details": [
+      [
+       "Urakkakisa",
+       "Offline strategy game with on-device Gemini Nano, started 23.11.2026."
+      ],
+      [
+       "change_user",
+       "Pick the Työ or Oma Android user from the lock screen, no root, no reset."
+      ]
+     ]
+    }
+   ],
+   "notes": "These six are real but shallower. Kirves is the most serious of them because the 2025 bookkeeping is its acceptance test. Ostosrobotti is the newest and is being built in another conversation.",
+   "ask": "Which of these would I miss in daily life if it disappeared?"
+  },
+  {
+   "layout": "cards",
+   "chapter": 2,
+   "title": "Tools around Exertus work and the race car",
+   "lead": "Smaller tools that support the bigger projects. Tap a card for details.",
+   "cards": [
+    {
+     "title": "Vihta 5",
+     "text": "Guitu mobile: edit CDC1430 projects on the phone.",
+     "details": [
+      [
+       "Scope",
+       "Open and edit an existing project, switch between function block view and TOML."
+      ],
+      [
+       "Make",
+       "Through an agent on a Windows machine using the Guitu command line."
+      ]
+     ]
+    },
+    {
+     "title": "CODESYS to Guitu",
+     "text": "Translator from a PLCopenXML export to Guitu TOML.",
+     "details": [
+      [
+       "Scope",
+       "ST, FBD and CFC, LD and I/O mapping."
+      ],
+      [
+       "Method",
+       "Deterministic core, LLM suggestion only for the gaps."
+      ]
+     ]
+    },
+    {
+     "title": "Copilot quote agent",
+     "text": "Quote calculation in Copilot Studio.",
+     "details": [
+      [
+       "Logic",
+       "Volume-tiered hardware pricing and spec-based labour estimation."
+      ],
+      [
+       "Output",
+       "Word and Excel templates through Power Automate flows."
+      ]
+     ]
+    },
+    {
+     "title": "WordPress AI content",
+     "text": "Two plugins for about ten AI-targeted publications a month.",
+     "details": [
+      [
+       "Plugins",
+       "AI SEO content plugin and a page management plugin."
+      ],
+      [
+       "Status 22.11.",
+       "Not installed yet. Next: calendar view, fewer fields, brand colours, background AI calls."
+      ]
+     ]
+    },
+    {
+     "title": "CFD simulator",
+     "text": "2D Lattice Boltzmann solver in Apps Script and Sheets.",
+     "details": [
+      [
+       "Features",
+       "Vehicle geometry presets, several visualisation modes, zoom and pan, force estimation."
+      ]
+     ]
+    },
+    {
+     "title": "Race car tools",
+     "text": "Action guidance for the Kupla build and an engine power estimator.",
+     "details": [
+      [
+       "Guidance",
+       "35 micro-tasks across 13 work areas with a Sheets dashboard."
+      ],
+      [
+       "Power tool",
+       "BMEP-based estimate with Finnish terminology."
+      ]
+     ]
+    }
+   ],
+   "notes": "Vihta 5 and the CODESYS translator connect to the Guitu fallback pilot: all three are about producing Guitu TOML without sitting in Guitu. The Apps Script tools are the oldest layer of the portfolio.",
+   "ask": "Which of these would a colleague actually use if I handed it over?"
+  },
+  {
+   "layout": "steps",
+   "chapter": 3,
+   "title": "What it adds up to, and what waits for me",
+   "lead": "The pattern is clear: I decide and test, agents build, and every step leaves a trace in git.",
+   "steps": [
+    {
+     "title": "What worked",
+     "text": "Phone-first development, one milestone per pull request, hardware tests by me, and a copied build setup that makes a new repo productive on day one."
+    },
+    {
+     "title": "What it proved at work",
+     "text": "The CDC1430 can carry modern graphics, Guitu's TOML format suits AI, and a local model can build a working Guitu project."
+    },
+    {
+     "title": "What waits for me",
+     "text": "Nine HCM-ECU pull requests, the Guitu FocusTest run, Köysti's Vallox and rule editor, Ostosrobotti phases and a hosting link for these decks."
+    }
+   ],
+   "highlight": {
+    "label": "Position",
+    "text": "Frontier models for 99 percent of the work, a local fallback for the rest, and no models of my own."
+   },
+   "contact": "Ville Kivelä · built with Claude · December 2026",
+   "notes": [
+    "Written for myself. The open list is taken from the notes and repositories as of 6.12.2026 and some items may already be settled.",
+    "Common thread worth protecting: the method. It is what lets this many projects run in parallel."
+   ],
+   "ask": "Which single open item, if closed this week, would unlock the most?"
+  }
+ ]
+}
