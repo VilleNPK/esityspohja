@@ -3,8 +3,15 @@ name: Build decks
 on:
   push:
     branches: [main]
+    paths-ignore: ["*.md", "docs/**"]
   pull_request:
+    paths-ignore: ["*.md", "docs/**"]
   workflow_dispatch:
+
+# A newer push to the same PR cancels the older run. Main is never cancelled mid-publish.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 permissions:
   contents: read
@@ -20,4 +27,5 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: decks
+          retention-days: 3   # artifacts count against the storage quota
           path: dist/
